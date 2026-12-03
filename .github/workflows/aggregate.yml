@@ -136,6 +136,10 @@ jobs:
       # plus a PR, which is also the org's one-auditable-pipeline rule finally
       # applying to this lane rather than being sidestepped by it.
       #
+      # The branch is ONE fixed name, `catalog/refresh`: signed-commit writes onto it
+      # when it exists, and the step below edits the open PR instead of opening
+      # another, so a night nobody merged no longer leaves a pile of draft PRs.
+      #
       # Two files, so two writes onto the same branch; the PR is opened separately
       # below, guarded on either write having actually changed something, so an
       # unchanged night proposes nothing instead of opening an empty PR.
@@ -144,7 +148,7 @@ jobs:
         uses: bounded-systems/.github/.github/actions/signed-commit@d126d721fa50275e12af0bdeaf1a2ff3016eedfd # signed-commit
         with:
           path: catalog.merged.json
-          branch: catalog/refresh-${{ github.run_id }}
+          branch: catalog/refresh
           base: main
           message: "chore: refresh merged catalog (run ${{ github.run_id }})"
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -157,7 +161,7 @@ jobs:
         uses: bounded-systems/.github/.github/actions/signed-commit@d126d721fa50275e12af0bdeaf1a2ff3016eedfd # signed-commit
         with:
           path: grounding.merged.json
-          branch: catalog/refresh-${{ github.run_id }}
+          branch: catalog/refresh
           base: main
           message: "chore: refresh merged grounding (run ${{ github.run_id }})"
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -167,7 +171,7 @@ jobs:
         if: ${{ steps.pub-catalog.outputs.changed == 'true' || steps.pub-grounding.outputs.changed == 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: catalog/refresh-${{ github.run_id }}
+          BRANCH: catalog/refresh
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           CATALOG_CHANGED: ${{ steps.pub-catalog.outputs.changed }}
           GROUNDING_CHANGED: ${{ steps.pub-grounding.outputs.changed }}
@@ -189,4 +193,6 @@ jobs:
           gh pr create --base main --head "$BRANCH" \
             --title "chore: refresh merged catalog (run ${GITHUB_RUN_ID})" \
             --body "$body" --draft \
-            || gh pr edit "$BRANCH" --body "$body"
+            || gh pr edit "$BRANCH" \
+              --title "chore: refresh merged catalog (run ${GITHUB_RUN_ID})" \
+              --body "$body"
