@@ -1119,7 +1119,7 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-09T19:32:21.537Z",
+    "generated": "2026-12-10T21:30:48.729Z",
     "sources": {
       ".github": {
         "sha": "b3ad3fa33253ac7bce0d34ba11a0841accfc143e",
@@ -1128,7 +1128,7 @@
         "symbols": 2
       },
       ".github-private": {
-        "sha": "2e03db6b49c83eb4a69dd9c56935cce93639e5d1",
+        "sha": "3314cd5872ac6e320507c3c11a46053fde59dd71",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1170,14 +1170,14 @@
         "symbols": 3
       },
       "brand": {
-        "sha": "3feb400874678685679e3c437addd6fcf63c6d2b",
+        "sha": "8c1a16503dc35da6e1a13114529bb5e4877a7a78",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 6,
         "groundingPath": "content/grounding.json"
       },
       "cas": {
-        "sha": "b242e5fc0c28d799261dde2107decd8d0b620f08",
+        "sha": "a151829102e91e13a9da655ed8fff54d01ede0ed",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1231,7 +1231,7 @@
         "symbols": 2
       },
       "dev-registry": {
-        "sha": "8b3e18790724fbcbaea49fff184334ed066aa29c",
+        "sha": "72b64c9bd8c517ea4f0e35a7dd36b88237c16b54",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1273,19 +1273,19 @@
         "symbols": 3
       },
       "door-scout": {
-        "sha": "2c3536343db8d38646b93b7bd691b02ea4475399",
+        "sha": "e2e7eed4aa5cc12057fc63299057266acd889752",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "env": {
-        "sha": "b816328032b2422f2d1ab1ddab38d2e4d6657f9c",
+        "sha": "b885bd6b54bbb33a1ceb2c9e8ad429aaac65ac54",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "facilities": {
-        "sha": "a88b9e54e667818ade3f5f50ad0abda6a96e8506",
+        "sha": "544e5426eaa6fb9ace288b791b474d289d32d101",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
@@ -1327,7 +1327,7 @@
         "symbols": 3
       },
       "git-ast": {
-        "sha": "7f4423c7ed7ff5a610f13095ad2f860815b5b0cc",
+        "sha": "e8d373a20f0727ff575a3346206c3cc230a5556d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1339,13 +1339,13 @@
         "symbols": 4
       },
       "guest-room": {
-        "sha": "33118ccf0b961c6ea3652908fb82992a2dba444a",
+        "sha": "3dc0afc42e1dfd59d467c3e05eefcb18e7cb2393",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "hooksmith": {
-        "sha": "cac66099c615aa9e958ef21ba7072552d3f38f0d",
+        "sha": "786487e6cbb76b88a11835048082bc0dc4892704",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1357,7 +1357,7 @@
         "symbols": 4
       },
       "lima-devshell": {
-        "sha": "4b64d3b23597aab8cd33f8f6cdacc9fc4f754c38",
+        "sha": "a94f721908afe739f962117ce1959843e44d0d5c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1399,7 +1399,7 @@
         "symbols": 3
       },
       "prx": {
-        "sha": "fe5f6e317fcfa8ff598595da80a706c24471c2ef",
+        "sha": "22528f8f794bfdf6e45048297146dcfd7dc83514",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1411,7 +1411,7 @@
         "symbols": 4
       },
       "schema-bridge": {
-        "sha": "f5f1287e540bd5709db0b3e34bcca8060e420443",
+        "sha": "a2bf75165daf6d7bfee71da82d843daabb637c0c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1429,7 +1429,7 @@
         "symbols": 3
       },
       "site": {
-        "sha": "288b7a6dd303c0b755073053259d91727a020c11",
+        "sha": "d8d2ed906db4d665cf2d3a5c2821120b82ca4c8f",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 22,
@@ -1442,7 +1442,7 @@
         "symbols": 4
       },
       "string-audit": {
-        "sha": "f74709cfa35ce7f1d392439ef32ae38b65207f9c",
+        "sha": "2853ad378d02c65d319176ae8977ffc9e619bacf",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1454,19 +1454,19 @@
         "symbols": 4
       },
       "trellis-private": {
-        "sha": "7b3f7838c29a04c072fbcc73da8b32dcc71f8787",
+        "sha": "0fea4ad55d58f0ab5cc06084760b24e7d6f1e787",
         "branch": "main",
         "catalogPath": "catalog.json",
         "symbols": 2
       },
       "verb-router": {
-        "sha": "12cf8836282c420ed05171bb3b236e99d2613f6a",
+        "sha": "00024deed6b6842338738333cd5cd55c5df7a6ba",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
       },
       "verbspec": {
-        "sha": "4c5bfd3c3d6b8a3974b30d849c4125648757dd60",
+        "sha": "480d52605a6ab97ddd410bdac8b10c026eb8e506",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
