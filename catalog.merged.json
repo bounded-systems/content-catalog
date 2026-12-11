@@ -1119,16 +1119,16 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-10T21:30:48.729Z",
+    "generated": "2026-12-11T22:32:56.404Z",
     "sources": {
       ".github": {
-        "sha": "b3ad3fa33253ac7bce0d34ba11a0841accfc143e",
+        "sha": "c984969d9f5a8532594cf0e89f6b045872455fd3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       ".github-private": {
-        "sha": "3314cd5872ac6e320507c3c11a46053fde59dd71",
+        "sha": "14c2ae361b6022e596d1686efef06b6787a6892e",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1429,7 +1429,7 @@
         "symbols": 3
       },
       "site": {
-        "sha": "d8d2ed906db4d665cf2d3a5c2821120b82ca4c8f",
+        "sha": "a04fec9c6edb863213fea696f6a2000969b3b590",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 22,
@@ -1454,7 +1454,7 @@
         "symbols": 4
       },
       "trellis-private": {
-        "sha": "0fea4ad55d58f0ab5cc06084760b24e7d6f1e787",
+        "sha": "4485a0c07d158598c61afe6c0fde10eb61850038",
         "branch": "main",
         "catalogPath": "catalog.json",
         "symbols": 2
