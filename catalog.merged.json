@@ -139,6 +139,196 @@
     "$description": "Short all-caps keyword strip — SVG headers, meta keywords.",
     "$source": "brand"
   },
+  "brand.approve": {
+    "$description": "Microcopy of the approve page (bdelanghe/chitin crates/chitin-approve): the phone page that approves messages queued to be sent as a person, with a passkey. Placeholders are {name}, filled by the surface; the surface escapes what it fills. Consumers flatten this group to dotted keys (approve.pending.title) and may strip the approve. prefix.",
+    "app": {
+      "title": {
+        "$value": "Approve",
+        "$description": "apple-mobile-web-app-title meta in every page head: the name under the Home Screen icon on iOS."
+      }
+    },
+    "manifest": {
+      "name": {
+        "$value": "Approve",
+        "$description": "Web manifest `name`: the installed app's full name."
+      },
+      "short_name": {
+        "$value": "Approve",
+        "$description": "Web manifest `short_name`: the label under the installed icon where space is short."
+      },
+      "description": {
+        "$value": "Approve messages queued to be sent as you, with a passkey.",
+        "$description": "Web manifest `description`: what the installed app is for, shown by install prompts."
+      }
+    },
+    "pending": {
+      "title": {
+        "$value": "Pending for you",
+        "$description": "Pending page <title> and <h1>. The page script also compares document.title to it to decide whether to reload the list when the app is resumed."
+      },
+      "summary": {
+        "none": {
+          "$value": "Nothing is waiting for you.",
+          "$description": "Pending page summary paragraph under the heading when no intent waits for the title."
+        },
+        "one": {
+          "$value": "One message waits to be sent as {who}. It is sent exactly as shown, once you confirm with your passkey.",
+          "$description": "Pending page summary when exactly one intent waits. {who} is the title messages are sent as (HTML-escaped)."
+        },
+        "many": {
+          "$value": "{n} messages wait to be sent as {who}. Each is sent exactly as shown, once you confirm it with your passkey.",
+          "$description": "Pending page summary when two or more intents wait. {n} is the count, {who} the title they are sent as (HTML-escaped)."
+        }
+      },
+      "check_again": {
+        "$value": "Check again",
+        "$description": "Pending page link that reloads the list."
+      },
+      "add_passkey": {
+        "$value": "Add this device's passkey",
+        "$description": "Pending page link to the register page."
+      },
+      "decline_hint": {
+        "$value": "To decline a message, run {command} at the Mac.",
+        "$description": "Pending page footnote: declining is not possible from the device, only at the Mac. {command} is pending.decline_command, rendered as code."
+      },
+      "decline_command": {
+        "$value": "chitin decline <id>",
+        "$description": "The command shown verbatim in pending.decline_hint, inside <code>; HTML-escaped at insertion (<id> is a literal placeholder for the reader, not substituted)."
+      }
+    },
+    "item": {
+      "heading": {
+        "$value": "To {to}",
+        "$description": "Heading of one pending intent; the approve button is described by it. {to} is the recipient (HTML-escaped)."
+      },
+      "meta": {
+        "$value": "Queued {age} ago by {by} (unverified), {chars} characters, #{hash}, id {id}",
+        "$description": "Metadata line under an intent's heading. {age} is a time.* phrase, {by} the unverified queuer, {chars} the length, {hash} the text hash, {id} the intent id."
+      },
+      "queued_by_unknown": {
+        "$value": "unknown",
+        "$description": "Stands in for {by} in item.meta when chitin did not say who queued the intent."
+      },
+      "approve_button": {
+        "$value": "Approve with passkey",
+        "$description": "Button on each pending intent: fetches a challenge and asks for the passkey."
+      }
+    },
+    "time": {
+      "under_a_minute": {
+        "$value": "under a minute",
+        "$description": "{age} in item.meta when the intent was queued less than 60 seconds ago."
+      },
+      "minutes": {
+        "$value": "{m} min",
+        "$description": "{age} in item.meta under an hour: {m} whole minutes."
+      },
+      "hours_minutes": {
+        "$value": "{h} h {m} min",
+        "$description": "{age} in item.meta from an hour on: {h} whole hours and {m} remaining minutes."
+      }
+    },
+    "register": {
+      "title": {
+        "$value": "Add this device's passkey",
+        "$description": "Register page <title> and <h1>."
+      },
+      "intro": {
+        "$value": "Two steps. On this device, create a passkey (Face ID, Touch ID or your password). Then, at the Mac, run one command and confirm it with Touch ID. Until the Mac confirms it, the passkey cannot approve anything as {who}.",
+        "$description": "Register page intro: the two steps, and that the passkey grants nothing until the Mac endorses it. {who} is the title (HTML-escaped)."
+      },
+      "step1": {
+        "$value": "Step 1, on this device",
+        "$description": "Register page heading over the label field and the create button."
+      },
+      "label": {
+        "$value": "Name for this passkey",
+        "$description": "Register page label of the passkey-name input."
+      },
+      "label_placeholder": {
+        "$value": "iPhone, MacBook",
+        "$description": "Placeholder of the passkey-name input: example names."
+      },
+      "create_button": {
+        "$value": "Create passkey",
+        "$description": "Register page button: navigator.credentials.create, then stage the response."
+      },
+      "step2": {
+        "$value": "Step 2, at the Mac",
+        "$description": "Heading of the section revealed after the passkey is created; focus moves to it."
+      },
+      "run_this": {
+        "$value": "Run this in Terminal on the Mac:",
+        "$description": "Lead-in to the staged `chitin webauthn register` command shown in Step 2."
+      },
+      "touch_id": {
+        "$value": "Touch ID will ask to add a passkey, credential {credential}. Confirm only if that matches. The command works once, within 10 minutes of starting.",
+        "$description": "Step 2 guidance: what the Mac's Touch ID prompt will name and how long the command stays valid. {credential} is the element the script fills with the credential fingerprint."
+      },
+      "back": {
+        "$value": "Back to pending messages",
+        "$description": "Register page link back to the pending page."
+      }
+    },
+    "problem": {
+      "forbidden": {
+        "title": {
+          "$value": "Not allowed here",
+          "$description": "Title and heading of the 403 page when a page request fails the gateway's checks; the machine reason from the check follows it."
+        }
+      },
+      "queue": {
+        "title": {
+          "$value": "Cannot read the queue",
+          "$description": "Title and heading of the error page when the pending list cannot be read from chitin."
+        },
+        "no_chitin": {
+          "$value": "the gateway could not run chitin; try again",
+          "$description": "Reason on the queue error page when chitin could not be run at all."
+        },
+        "bad_list": {
+          "$value": "chitin pending exited {status} without a list",
+          "$description": "Reason on the queue error page when chitin ran but printed no list. {status} is the process exit status."
+        }
+      }
+    },
+    "script": {
+      "gateway_answered": {
+        "$value": "the gateway answered {status}",
+        "$description": "Page script: the reason used when an API answer is not JSON. {status} is the HTTP status code; it is shown after script.not_sent or script.not_registered."
+      },
+      "cancelled": {
+        "$value": "The passkey prompt was cancelled or timed out.",
+        "$description": "Page script: the reason shown when the WebAuthn prompt is dismissed or times out (NotAllowedError)."
+      },
+      "already_has_passkey": {
+        "$value": "This device already has your passkey (synced through iCloud Keychain). You can approve from here now; no new passkey is needed.",
+        "$description": "Page script: the reason shown when registering on a device that already holds one of the registered passkeys (WebAuthn InvalidStateError), e.g. an iPad that got the iPhone's passkey through iCloud Keychain."
+      },
+      "changed": {
+        "$value": "this message changed since the page loaded. Reload and read it again.",
+        "$description": "Page script: the reason shown when the challenge's recipient or text differs from what the page shows; nothing is signed."
+      },
+      "sent": {
+        "$value": "Sent to {to}. {message}",
+        "$description": "Page script: live-region and inline result after an approval is accepted. {to} is the recipient, {message} chitin's own message (may be empty)."
+      },
+      "not_sent": {
+        "$value": "Not sent: {why}",
+        "$description": "Page script: live-region and inline result when an approval fails. {why} is the reason."
+      },
+      "created": {
+        "$value": "Passkey created on this device. It does not count yet: finish at the Mac.",
+        "$description": "Page script: live-region message after the passkey is created and staged, before the Mac endorses it."
+      },
+      "not_registered": {
+        "$value": "Not registered: {why}",
+        "$description": "Page script: live-region message when creating or staging the passkey fails. {why} is the reason."
+      }
+    },
+    "$source": "brand"
+  },
   "cas.name": {
     "type": "name",
     "value": "cas",
@@ -929,89 +1119,89 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-08-28T17:47:49.200Z",
+    "generated": "2026-12-11T22:32:56.404Z",
     "sources": {
       ".github": {
-        "sha": "0bb81373f3f585bf8f38ead95a5eed0bfdbdac67",
+        "sha": "c984969d9f5a8532594cf0e89f6b045872455fd3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       ".github-private": {
-        "sha": "da0ec9997c22aba9c45b93f10fcb43070ea62582",
+        "sha": "14c2ae361b6022e596d1686efef06b6787a6892e",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "anchored-chain": {
-        "sha": "6bbc85e16b027e763e8ddd7e501043becd5a9d9e",
+        "sha": "81d9bfecd31cc674d0549f7a62906923e5413149",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "anchored-chain-sqlite": {
-        "sha": "78820318d881d572d706ddc8d4493f55b6b777c4",
+        "sha": "314478afca4413094649d9f65051a15e4b8579a9",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "audit-context": {
-        "sha": "acc2a88adde0de0bacaf1b0b56acfc1aa7132877",
+        "sha": "af9b4b1a75df731f4df8571c0cb4d7aa837e9d23",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "auth": {
-        "sha": "2f56e3c6e0c26306989f354c3498fc305b36314d",
+        "sha": "fdc80aaed3e7db638db3ebfe227c79be3e7fe0fc",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "bd": {
-        "sha": "b0d8213946e26eeaa3386d16abd284bad5ac1af8",
+        "sha": "a5798ac67c52e0dfe8ae83fc187b7ee792b85c47",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "bounded.tools": {
-        "sha": "d6288c53977a7b3dd1a5424788b2571f2aaddf8b",
+        "sha": "cbdaedaa960e59144a7524db37aca0746387a2f3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "brand": {
-        "sha": "0f27d833e4a90200ae7145b438d6559ba79a425e",
+        "sha": "8c1a16503dc35da6e1a13114529bb5e4877a7a78",
         "branch": "main",
         "catalogPath": "content/strings.json",
-        "symbols": 5,
+        "symbols": 6,
         "groundingPath": "content/grounding.json"
       },
       "cas": {
-        "sha": "da28d75d6f7754bc58b61c76f2ecf08f9158a173",
+        "sha": "a151829102e91e13a9da655ed8fff54d01ede0ed",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "claude-box": {
-        "sha": "45baa4717f13fe8c240c16429f60d2aacecc8099",
+        "sha": "f83f2cf64354d65712529f090542b600f1e86f53",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "claude-token-tools": {
-        "sha": "fc56474811b4b94a4c7e2787f38ec1c56bc5dd22",
+        "sha": "8b06da22e91794c375100a2cf0c96165ac80a26b",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
       },
       "content-catalog": {
-        "sha": "dc3e7f2fe720cd133edcecbe0b81f229183b019b",
+        "sha": "06a34851ca5143ed3e5c23161ddd909f780949f5",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "dev-contracts": {
-        "sha": "9ff0ffacd6558ebc47aa4daf4992ebd15f8d5973",
+        "sha": "f72f7e34f443abd936e7fff089c97ec9bae016ea",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1041,242 +1231,242 @@
         "symbols": 2
       },
       "dev-registry": {
-        "sha": "98af5119eaecf4249f4acdbdb6e9ab0925ff6c2f",
+        "sha": "72b64c9bd8c517ea4f0e35a7dd36b88237c16b54",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "disposition": {
-        "sha": "af3e7ef8ba9bbc43b39c6b5c2146eebf04601b90",
+        "sha": "f1ed1a5fd21a506761c626febb4aef4a9fce3863",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-concierge": {
-        "sha": "b04e54dcac9469f320cc5a0971ac0eb8824ff06d",
+        "sha": "bc1297e3f5bb3a6ed23003cde17f0b925284e13c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-keeper": {
-        "sha": "35f1352dbf04a236142f08af089bdaf9c1b51297",
+        "sha": "ac371f6c1d88a2525301d1333670c0a888f76d6d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-kit": {
-        "sha": "4b7063d1078c488f250e267a6b612bb0c8dc5479",
+        "sha": "e93cbad00f52058c78dd5d99a1be4a1e189fb8d9",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-net": {
-        "sha": "9676334bafce144cb69f281575a6b864e2b185c2",
+        "sha": "6173bff3bf6fce3e8ec7e2ed12f60daf330874ea",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-peercred": {
-        "sha": "6d7375dc5b2d3fc7b6353daecca3f6faae79ad4f",
+        "sha": "8346d8aa9159c58fcf05969a5ed2e405c097f310",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-scout": {
-        "sha": "992ae1cf00f0891c75cd5002a07b67b478ea4082",
+        "sha": "e2e7eed4aa5cc12057fc63299057266acd889752",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "env": {
-        "sha": "e6c8a058b72b4ba9a0408de203915d043159fbfe",
+        "sha": "b885bd6b54bbb33a1ceb2c9e8ad429aaac65ac54",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "facilities": {
-        "sha": "3bfb1c6a539b88506c18e9808cf9098ae7c8cc96",
+        "sha": "544e5426eaa6fb9ace288b791b474d289d32d101",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
       },
       "fold-engine": {
-        "sha": "cd23d7f39c86b25c8be35dd5ec6aefd2df87dd20",
+        "sha": "48d51aedeb6a0ee8326b54144ddad7521aeb24bc",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "frond": {
-        "sha": "6a22521730f2e4379af5ae905569e6f18c7095c1",
+        "sha": "83d00d31c09da23a7b219f04ae3c6565a1d600c5",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "fs": {
-        "sha": "e0d650db91fe6bb82c91fbd40368dcfc36e39038",
+        "sha": "e5c4be2f25727c6ae832004bb7e8f6cbcb3dfbe3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "gh": {
-        "sha": "1a6b2ef08ae695e22d83114fb3737d2d44bffb67",
+        "sha": "4f41fb5ee8bc3ac6add30f3a5b9c583aa805efe3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "gh-project-room": {
-        "sha": "04d61424723d21c413895cae3fd240547199e823",
+        "sha": "406f99626ed0e92a1b5a960f70eb9559904bb82a",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "git": {
-        "sha": "aac636d56b6a7503c55adbc24fdbc5e53fc6ee19",
+        "sha": "462c943af7dc5f54968329b5edbd302173f60194",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "git-ast": {
-        "sha": "45e9b615ba09750b75d80d173997ae711f0b87c9",
+        "sha": "e8d373a20f0727ff575a3346206c3cc230a5556d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "github-budget": {
-        "sha": "69d2701fc6b39895eb2eeffb25faa91693819f71",
+        "sha": "1d1cdffead9eff635501ea7998d1f6e8d9185a50",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "guest-room": {
-        "sha": "bbb1f5c7604d35254da0f14f791146908a16a947",
+        "sha": "3dc0afc42e1dfd59d467c3e05eefcb18e7cb2393",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "hooksmith": {
-        "sha": "38793641efca1fe4c52a0d758dbd4c8ddf30dedf",
+        "sha": "786487e6cbb76b88a11835048082bc0dc4892704",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "host": {
-        "sha": "c0aa870b82677f41613a0c19b3d232d42337ce73",
+        "sha": "6b95f6cc6b42d2d241d7fe81e185d6c3b75faebe",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "lima-devshell": {
-        "sha": "d81523e5ac2d6a530eccc1a89cc9da2325030b42",
+        "sha": "a94f721908afe739f962117ce1959843e44d0d5c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "lobby": {
-        "sha": "0ddefe817222e41930d71f25e13f728b29918141",
+        "sha": "077859b599fe7a0201328b7bd384215d56996475",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "lone": {
-        "sha": "44fc7cbfde77a74bedde1838071be335f4b9c46a",
+        "sha": "9c6b2b285eabc855ce60a331d0fbed395f228b20",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "machine-schema": {
-        "sha": "b20d754ce5ed823ff07de3470e48bdfa04bc444d",
+        "sha": "cb570ebd07913a581be673295c63855a10bb627c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "ocap-provenance": {
-        "sha": "683333d8a026e2d924ec3a6f8e769b96edb01019",
+        "sha": "d71a7fa0984763a3bd9b7baf5e6e9d17e070fbab",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "policy": {
-        "sha": "0449f9125380f57f026d527355bd6ed9d07bf374",
+        "sha": "6fe3bb044248cb1c0ae894f89e56c9bcb1167788",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "proc": {
-        "sha": "b98ad64cf46ecbefda0e38a33c20565c41915b5e",
+        "sha": "bbacc312dcb55b00167642ddf82cb73b283b3ac9",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "prx": {
-        "sha": "1afc46ff15968b8dc6aa0a782e1bef940b3c5423",
+        "sha": "22528f8f794bfdf6e45048297146dcfd7dc83514",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "repo-root": {
-        "sha": "3cc8405fd1901f5ecda984f6ecb920b3c327752b",
+        "sha": "838fad2a6b7a3e325de47234b4b3c5dda2ed0f72",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "schema-bridge": {
-        "sha": "4f8e7031a753fd99d98c2fb862b926b5bf1eba02",
+        "sha": "a2bf75165daf6d7bfee71da82d843daabb637c0c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "schema-gen": {
-        "sha": "82bf44800a26c825ad0521d84ac36cc14362919f",
+        "sha": "03a8315ffefef414ad4b709838b5da7c7b34ac74",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "scout": {
-        "sha": "8e573dc15f30e1d16e3af44d569dcce66454ac94",
+        "sha": "659eaf186bb0d00d83565b1550f0b2cfc3631791",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "site": {
-        "sha": "d996cfda6eba97b06234f07b6138e296316121e1",
+        "sha": "a04fec9c6edb863213fea696f6a2000969b3b590",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 22,
         "groundingPath": "data/audit/grounding.json"
       },
       "slack": {
-        "sha": "ab3a03f2ca93f428abe29191b0107b3ada2df1c6",
+        "sha": "575f156e6faebd63c667f9c9a08c9b8f318f64d7",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "string-audit": {
-        "sha": "4c8a3fdadd9bff54da298539c0e6335797b33fa6",
+        "sha": "2853ad378d02c65d319176ae8977ffc9e619bacf",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "surface-sync": {
-        "sha": "52b1d2d26d7983ed33dbea25234df399c5aeda30",
+        "sha": "822242f74467624bf7f73561efa0cb177d2c1a7d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "trellis-private": {
-        "sha": "8609df2ea122585c2e2912e4c12f9f1088d761ca",
+        "sha": "4485a0c07d158598c61afe6c0fde10eb61850038",
         "branch": "main",
         "catalogPath": "catalog.json",
         "symbols": 2
       },
       "verb-router": {
-        "sha": "c92202080ad401f14325d34c6fb0c8afce77f70b",
+        "sha": "00024deed6b6842338738333cd5cd55c5df7a6ba",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
       },
       "verbspec": {
-        "sha": "8f2d6ed0ad34803ef9bfcee1f90865073b2c2d96",
+        "sha": "480d52605a6ab97ddd410bdac8b10c026eb8e506",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
