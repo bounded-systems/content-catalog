@@ -203,8 +203,8 @@
         "$description": "Heading of one pending intent; the approve button is described by it. {to} is the recipient (HTML-escaped)."
       },
       "meta": {
-        "$value": "Queued {age} ago by {by} (unverified), {chars} characters, #{hash}, id {id}",
-        "$description": "Metadata line under an intent's heading. {age} is a time.* phrase, {by} the unverified queuer, {chars} the length, {hash} the text hash, {id} the intent id."
+        "$value": "Queued {age} ago by {by}, {chars} characters, #{hash}, id {id}",
+        "$description": "Metadata line under an intent's heading. {age} is a time.* phrase, {by} the queuer with chitin's verdict on its signature (chitin's queuer.line without its 'queued by ' prefix, e.g. 'work-x (seat, key 1ee5c2d9, origin seat)' or 'work-x (unverified: no signature)'), {chars} the length, {hash} the text hash, {id} the intent id."
       },
       "queued_by_unknown": {
         "$value": "unknown",
@@ -1119,71 +1119,71 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-11T22:32:56.404Z",
+    "generated": "2026-12-14T23:42:35.239Z",
     "sources": {
       ".github": {
-        "sha": "c984969d9f5a8532594cf0e89f6b045872455fd3",
+        "sha": "c3520a3e158fabfe383ed34fea9be0c39ad6f5ba",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       ".github-private": {
-        "sha": "14c2ae361b6022e596d1686efef06b6787a6892e",
+        "sha": "31bd4740ddb7538a7fe0057e6942d7f381d69a2a",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "anchored-chain": {
-        "sha": "81d9bfecd31cc674d0549f7a62906923e5413149",
+        "sha": "f69963af8aa92823467c60078d329fa28cee1ca7",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "anchored-chain-sqlite": {
-        "sha": "314478afca4413094649d9f65051a15e4b8579a9",
+        "sha": "3a17923556766015a9c5af99ed2d01728b693192",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "audit-context": {
-        "sha": "af9b4b1a75df731f4df8571c0cb4d7aa837e9d23",
+        "sha": "eda333fabcdfcd1697e57c95f357eaf5b0644f67",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "auth": {
-        "sha": "fdc80aaed3e7db638db3ebfe227c79be3e7fe0fc",
+        "sha": "b6de2a8e8199bee4440085392272b73e75711a07",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "bd": {
-        "sha": "a5798ac67c52e0dfe8ae83fc187b7ee792b85c47",
+        "sha": "8c495eda90c29e527f76995c54fc264ebdb65317",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "bounded.tools": {
-        "sha": "cbdaedaa960e59144a7524db37aca0746387a2f3",
+        "sha": "eca71ebbdc037fc2d439e03eeafb2fa2f2e77d3a",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "brand": {
-        "sha": "8c1a16503dc35da6e1a13114529bb5e4877a7a78",
+        "sha": "257ba9ad459b745e71d37b0e26141cb2cfea976d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 6,
         "groundingPath": "content/grounding.json"
       },
       "cas": {
-        "sha": "a151829102e91e13a9da655ed8fff54d01ede0ed",
+        "sha": "cdf53b3642a692ec71d45891c75aa5711b37d5eb",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "claude-box": {
-        "sha": "f83f2cf64354d65712529f090542b600f1e86f53",
+        "sha": "96106cc8bd6f6acb8750238c94eb2d45d7cdea01",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1237,49 +1237,49 @@
         "symbols": 3
       },
       "disposition": {
-        "sha": "f1ed1a5fd21a506761c626febb4aef4a9fce3863",
+        "sha": "ebb575d8bbe594e808fc7eb6ac8594aedb7c31c3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-concierge": {
-        "sha": "bc1297e3f5bb3a6ed23003cde17f0b925284e13c",
+        "sha": "7a8e7f1b5b65bbd64f592ea63822237a4b2ffe48",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-keeper": {
-        "sha": "ac371f6c1d88a2525301d1333670c0a888f76d6d",
+        "sha": "dba28568f45b97f2c3660116de0376be85a4ddb0",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-kit": {
-        "sha": "e93cbad00f52058c78dd5d99a1be4a1e189fb8d9",
+        "sha": "75a92005758dfd6ffa1310ec185f35a1b3c3f217",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-net": {
-        "sha": "6173bff3bf6fce3e8ec7e2ed12f60daf330874ea",
+        "sha": "9e021ba154e4d78e5f0f2378a6abe7b5dd29c1fa",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "door-peercred": {
-        "sha": "8346d8aa9159c58fcf05969a5ed2e405c097f310",
+        "sha": "7af6f033da6c4a07ea2f39ce071f7795fbfb9600",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "door-scout": {
-        "sha": "e2e7eed4aa5cc12057fc63299057266acd889752",
+        "sha": "64b401a4e558eeba844e7b3b117e596a1af54d90",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "env": {
-        "sha": "b885bd6b54bbb33a1ceb2c9e8ad429aaac65ac54",
+        "sha": "bb56c42687ccef830c27833f36659c9dd1e1cc6e",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1303,13 +1303,13 @@
         "symbols": 3
       },
       "fs": {
-        "sha": "e5c4be2f25727c6ae832004bb7e8f6cbcb3dfbe3",
+        "sha": "ef7032a23e197b2b9b1b28f427b425107ba99a89",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "gh": {
-        "sha": "4f41fb5ee8bc3ac6add30f3a5b9c583aa805efe3",
+        "sha": "5c1a5668d3269bfb8e2d0051272925a3d214fb73",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1321,37 +1321,37 @@
         "symbols": 3
       },
       "git": {
-        "sha": "462c943af7dc5f54968329b5edbd302173f60194",
+        "sha": "1026aebe0d3039af36fa7c5ae4c6e846ca56e4e1",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "git-ast": {
-        "sha": "e8d373a20f0727ff575a3346206c3cc230a5556d",
+        "sha": "4890ae2222b6a480c764abc788e20cbab0a3e388",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "github-budget": {
-        "sha": "1d1cdffead9eff635501ea7998d1f6e8d9185a50",
+        "sha": "f30dedc03880225aa0157ea2041a7c7bd999851a",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "guest-room": {
-        "sha": "3dc0afc42e1dfd59d467c3e05eefcb18e7cb2393",
+        "sha": "c93a3b7d9a5e3221455ccf212a67d35e27a88333",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "hooksmith": {
-        "sha": "786487e6cbb76b88a11835048082bc0dc4892704",
+        "sha": "51024955e1af36946dedb456b642fcfc1354218b",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "host": {
-        "sha": "6b95f6cc6b42d2d241d7fe81e185d6c3b75faebe",
+        "sha": "595ae06a64f169a596e1da16d6671fa41293ae54",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1369,43 +1369,43 @@
         "symbols": 2
       },
       "lone": {
-        "sha": "9c6b2b285eabc855ce60a331d0fbed395f228b20",
+        "sha": "75cac3d4ea86b0ba245ee63a9c8dbb53494c1ba2",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "machine-schema": {
-        "sha": "cb570ebd07913a581be673295c63855a10bb627c",
+        "sha": "995dabe4ab9e2584146ef6c8c362a9e3b5662691",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "ocap-provenance": {
-        "sha": "d71a7fa0984763a3bd9b7baf5e6e9d17e070fbab",
+        "sha": "ad68836184cfc23373d1e8db63fbc6b334f89822",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
       },
       "policy": {
-        "sha": "6fe3bb044248cb1c0ae894f89e56c9bcb1167788",
+        "sha": "2c052bc5fd611c191709eb9d1ec86c823e3c1c61",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "proc": {
-        "sha": "bbacc312dcb55b00167642ddf82cb73b283b3ac9",
+        "sha": "983f0e56fb19a138b1b06d8bca12a1074fb82099",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "prx": {
-        "sha": "22528f8f794bfdf6e45048297146dcfd7dc83514",
+        "sha": "3f0f1b8a02db300fed264700aa72a4d81b5f8b79",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "repo-root": {
-        "sha": "838fad2a6b7a3e325de47234b4b3c5dda2ed0f72",
+        "sha": "546bd652130f7042a72ad181e0d4603b25d84c33",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1417,26 +1417,26 @@
         "symbols": 3
       },
       "schema-gen": {
-        "sha": "03a8315ffefef414ad4b709838b5da7c7b34ac74",
+        "sha": "0a54be6de3e4a1aed0db0ce98f5d51a801a09801",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "scout": {
-        "sha": "659eaf186bb0d00d83565b1550f0b2cfc3631791",
+        "sha": "6feccac6018baa4b5a16da7e998d9e50f92f5d66",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "site": {
-        "sha": "a04fec9c6edb863213fea696f6a2000969b3b590",
+        "sha": "0516f61b7baa96d12658b792c49367ea8c1133fe",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 22,
         "groundingPath": "data/audit/grounding.json"
       },
       "slack": {
-        "sha": "575f156e6faebd63c667f9c9a08c9b8f318f64d7",
+        "sha": "f0055cb7968bd2fea9cbb259c23db647e1a83f0d",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1448,7 +1448,7 @@
         "symbols": 2
       },
       "surface-sync": {
-        "sha": "822242f74467624bf7f73561efa0cb177d2c1a7d",
+        "sha": "3750e5c0be55504b4ba9a97951661e6885beb946",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1466,7 +1466,7 @@
         "symbols": 1
       },
       "verbspec": {
-        "sha": "480d52605a6ab97ddd410bdac8b10c026eb8e506",
+        "sha": "a43620b31b37eb262f7e42c283f262a08280d906",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
