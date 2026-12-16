@@ -1119,7 +1119,7 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-14T23:42:35.239Z",
+    "generated": "2026-12-16T01:41:02.520Z",
     "sources": {
       ".github": {
         "sha": "c3520a3e158fabfe383ed34fea9be0c39ad6f5ba",
@@ -1170,7 +1170,7 @@
         "symbols": 3
       },
       "brand": {
-        "sha": "257ba9ad459b745e71d37b0e26141cb2cfea976d",
+        "sha": "9de724140ebc9ccdfa62f687c9511f7fa874a33c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 6,
@@ -1189,7 +1189,7 @@
         "symbols": 3
       },
       "claude-token-tools": {
-        "sha": "8b06da22e91794c375100a2cf0c96165ac80a26b",
+        "sha": "73dfcdf0890583a88da8abb71e20dae836c914b5",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
@@ -1231,7 +1231,7 @@
         "symbols": 2
       },
       "dev-registry": {
-        "sha": "72b64c9bd8c517ea4f0e35a7dd36b88237c16b54",
+        "sha": "19c3127e6405bf9b1a07ba7e01baad2f9426ec6e",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1249,7 +1249,7 @@
         "symbols": 2
       },
       "door-keeper": {
-        "sha": "dba28568f45b97f2c3660116de0376be85a4ddb0",
+        "sha": "fd2efef7147ef3105f3cdcb7e17e0bbcd8880ef3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1273,7 +1273,7 @@
         "symbols": 3
       },
       "door-scout": {
-        "sha": "64b401a4e558eeba844e7b3b117e596a1af54d90",
+        "sha": "bad5b8c4ba5637f19bc54297168885d4cb3e372e",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1285,13 +1285,13 @@
         "symbols": 4
       },
       "facilities": {
-        "sha": "544e5426eaa6fb9ace288b791b474d289d32d101",
+        "sha": "c493506b846f8594fadb9e5d921cfed8e3eec9c1",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
       },
       "fold-engine": {
-        "sha": "48d51aedeb6a0ee8326b54144ddad7521aeb24bc",
+        "sha": "e9c5b20bedbc405a4d6c57b6486b56da0510b282",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1357,7 +1357,7 @@
         "symbols": 4
       },
       "lima-devshell": {
-        "sha": "a94f721908afe739f962117ce1959843e44d0d5c",
+        "sha": "e8ef2a6ea212e0904b65ff79b71aad781aaa41ff",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1381,7 +1381,7 @@
         "symbols": 4
       },
       "ocap-provenance": {
-        "sha": "ad68836184cfc23373d1e8db63fbc6b334f89822",
+        "sha": "9c1393eed042ed7955ecb3c2c155a7e72271ff4b",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1411,7 +1411,7 @@
         "symbols": 4
       },
       "schema-bridge": {
-        "sha": "a2bf75165daf6d7bfee71da82d843daabb637c0c",
+        "sha": "ea9d3aeb88ddf8822c7b60ff019f2658ed465b63",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1442,7 +1442,7 @@
         "symbols": 4
       },
       "string-audit": {
-        "sha": "2853ad378d02c65d319176ae8977ffc9e619bacf",
+        "sha": "6e0743730c25d7cf1216157db055605f52d53905",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 2
@@ -1460,7 +1460,7 @@
         "symbols": 2
       },
       "verb-router": {
-        "sha": "00024deed6b6842338738333cd5cd55c5df7a6ba",
+        "sha": "87774ddfaeffa286a1f6c35c3d5e37e53b4b9c69",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 1
