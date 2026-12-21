@@ -1119,7 +1119,7 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-18T11:42:20.751Z",
+    "generated": "2026-12-21T13:41:01.185Z",
     "sources": {
       ".github": {
         "sha": "c3520a3e158fabfe383ed34fea9be0c39ad6f5ba",
@@ -1399,7 +1399,7 @@
         "symbols": 3
       },
       "prx": {
-        "sha": "3f0f1b8a02db300fed264700aa72a4d81b5f8b79",
+        "sha": "f2110392948bfddbf129ac643d4e019bf7b17d1a",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1429,7 +1429,7 @@
         "symbols": 3
       },
       "site": {
-        "sha": "0516f61b7baa96d12658b792c49367ea8c1133fe",
+        "sha": "5e1b08a5b74be8bd42bdabd0c045a2aab55c4a7c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 22,
