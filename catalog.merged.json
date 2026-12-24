@@ -1119,7 +1119,7 @@
   },
   "$provenance": {
     "org": "bounded-systems",
-    "generated": "2026-12-23T12:47:53.078Z",
+    "generated": "2026-12-24T12:53:37.049Z",
     "sources": {
       ".github": {
         "sha": "c3520a3e158fabfe383ed34fea9be0c39ad6f5ba",
@@ -1134,31 +1134,31 @@
         "symbols": 2
       },
       "anchored-chain": {
-        "sha": "f69963af8aa92823467c60078d329fa28cee1ca7",
+        "sha": "569f2ff684d4dc0ebcadbfab9ad3a76ecd347b50",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "anchored-chain-sqlite": {
-        "sha": "3a17923556766015a9c5af99ed2d01728b693192",
+        "sha": "88eafb2f004801d28bbf80f137b8948e0bb499b1",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "audit-context": {
-        "sha": "eda333fabcdfcd1697e57c95f357eaf5b0644f67",
+        "sha": "22e3fd7ac99be71035da6c75803aa37a5de30be7",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
       },
       "auth": {
-        "sha": "b6de2a8e8199bee4440085392272b73e75711a07",
+        "sha": "e1e1ad30d94a18262f44cd5e33af253abee044d4",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "bd": {
-        "sha": "8c495eda90c29e527f76995c54fc264ebdb65317",
+        "sha": "5abe0fd491116ba37d0c026e81a32a1953f415a3",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1170,14 +1170,14 @@
         "symbols": 3
       },
       "brand": {
-        "sha": "9de724140ebc9ccdfa62f687c9511f7fa874a33c",
+        "sha": "2a557085c966b4f55974ab53d62a30e88057c6c0",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 6,
         "groundingPath": "content/grounding.json"
       },
       "cas": {
-        "sha": "cdf53b3642a692ec71d45891c75aa5711b37d5eb",
+        "sha": "a8b5a8e90f401d1d81e2a8ae08979b06daff3d71",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1237,7 +1237,7 @@
         "symbols": 3
       },
       "disposition": {
-        "sha": "ebb575d8bbe594e808fc7eb6ac8594aedb7c31c3",
+        "sha": "5a89be758f8f262d507997551c20ab1ef0a00735",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1279,7 +1279,7 @@
         "symbols": 2
       },
       "env": {
-        "sha": "bb56c42687ccef830c27833f36659c9dd1e1cc6e",
+        "sha": "41f13fd1c581212920b9cd94c734c3477327fba8",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1303,13 +1303,13 @@
         "symbols": 3
       },
       "fs": {
-        "sha": "ef7032a23e197b2b9b1b28f427b425107ba99a89",
+        "sha": "b47920dad840cd2e7bda20d75c418c0c5af2b4a7",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "gh": {
-        "sha": "5c1a5668d3269bfb8e2d0051272925a3d214fb73",
+        "sha": "28fd1bfa027f4a4d5c6e7a8053664b26c37fd0fd",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1321,7 +1321,7 @@
         "symbols": 3
       },
       "git": {
-        "sha": "1026aebe0d3039af36fa7c5ae4c6e846ca56e4e1",
+        "sha": "36ff92e21eddc673b2e7972a0aaeb5191f58c1a9",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1333,7 +1333,7 @@
         "symbols": 3
       },
       "github-budget": {
-        "sha": "f30dedc03880225aa0157ea2041a7c7bd999851a",
+        "sha": "ab3372404106b6e99ce20fa602c2aaa09d28f8e6",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1351,7 +1351,7 @@
         "symbols": 2
       },
       "host": {
-        "sha": "595ae06a64f169a596e1da16d6671fa41293ae54",
+        "sha": "ca3f8479a75b204dd449dfcd48f2fbc2011b692c",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1375,7 +1375,7 @@
         "symbols": 3
       },
       "machine-schema": {
-        "sha": "995dabe4ab9e2584146ef6c8c362a9e3b5662691",
+        "sha": "3ff846274d2eb61454b0b66705febef33f3dce00",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1387,25 +1387,25 @@
         "symbols": 2
       },
       "policy": {
-        "sha": "2c052bc5fd611c191709eb9d1ec86c823e3c1c61",
+        "sha": "19e654b090f84c822b85cf8a4af83609294f16fc",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "proc": {
-        "sha": "983f0e56fb19a138b1b06d8bca12a1074fb82099",
+        "sha": "58d322bc409fa00e463f60b50a3dbfd21ee24a17",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "prx": {
-        "sha": "f2110392948bfddbf129ac643d4e019bf7b17d1a",
+        "sha": "893cc1643f171e9eb7c6720861d7a03b6fd839b9",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
       },
       "repo-root": {
-        "sha": "546bd652130f7042a72ad181e0d4603b25d84c33",
+        "sha": "914c854200efe009bf7191744831d784fc1760b6",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1423,7 +1423,7 @@
         "symbols": 4
       },
       "scout": {
-        "sha": "6feccac6018baa4b5a16da7e998d9e50f92f5d66",
+        "sha": "a207e29044f6ddd90f6976ef87befd100331ccdb",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 3
@@ -1436,7 +1436,7 @@
         "groundingPath": "data/audit/grounding.json"
       },
       "slack": {
-        "sha": "f0055cb7968bd2fea9cbb259c23db647e1a83f0d",
+        "sha": "af3c9ea072bed2a7f46e7dc98a94465816909c81",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
@@ -1448,7 +1448,7 @@
         "symbols": 2
       },
       "surface-sync": {
-        "sha": "3750e5c0be55504b4ba9a97951661e6885beb946",
+        "sha": "8c54878c88e8830646a8603e65585fa42a9718d1",
         "branch": "main",
         "catalogPath": "content/strings.json",
         "symbols": 4
